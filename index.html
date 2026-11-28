@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch { }
+  </script>
+  <title>ياسر محمد خضري محمد | مدير عام نظم المعلومات والتحول الرقمي</title>
+  <meta name="description"
+    content="الموقع الشخصي والسيرة الذاتية للأستاذ ياسر محمد خضري محمد — مدير عام الإدارة العامة لنظم المعلومات والتحول الرقمي بجامعة الأقصر، ومدرب معتمد من المجلس الأعلى للجامعات.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">تخطي إلى المحتوى الرئيسي</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="العودة إلى أعلى الصفحة - ياسر محمد خضري">
+        <span class="brand-monogram" aria-hidden="true">ي خ</span>
+        <span class="brand-text">
+          <strong>ياسر محمد خضري</strong>
+          <small>نظم المعلومات والتحول الرقمي</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="التنقل الرئيسي">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu"
+          aria-label="فتح قائمة التنقل">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+        <ul id="nav-menu" class="nav-list">
+          <li><a href="#about">نبذة تعريفية</a></li>
+          <li><a href="#experience">المسيرة المهنية</a></li>
+          <li><a href="#credentials">الشهادات والدورات</a></li>
+          <li><a href="#skills">المهارات التقنية</a></li>
+          <li><a href="#conferences">المؤتمرات</a></li>
+          <li><a href="#contact">التواصل</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn theme-toggle">
+          <span class="theme-opt theme-opt--to-dark">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <span class="visually-hidden">التبديل إلى الوضع الداكن</span>
+          </span>
+          <span class="theme-opt theme-opt--to-light">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <span class="visually-hidden">التبديل إلى الوضع الفاتح</span>
+          </span>
+        </button>
+        <button type="button" id="print-cv-btn" class="btn btn-outline btn-sm">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 6 2 18 2 18 9" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect x="6" y="14" width="12" height="8" />
+          </svg>
+          <span>طباعة السيرة</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            جامعة الأقصر — مبنى الإدارة المركزية
+          </p>
+          <h1 id="hero-heading" tabindex="-1">ياسر محمد خضري محمد</h1>
+          <p class="hero-role">
+            مدير عام الإدارة العامة لنظم المعلومات والتحول الرقمي — جامعة الأقصر
+          </p>
+          <p class="hero-lead">
+            قيادي وخبير في نظم المعلومات والتحول الرقمي وتطوير الويب بأكثر من <strong>20 عاماً</strong> من الخبرة
+            الأكاديمية والإدارية والتدريبية بين جامعتي الأقصر وجنوب الوادي، ومدرب معتمد من المجلس الأعلى للجامعات
+            المصرية.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">تواصل معي</a>
+            <button type="button" id="open-quick-card" class="btn btn-secondary">بطاقة التواصل السريع</button>
+            <a href="CV-Yasserkhodary-Arabic.pdf" class="btn btn-ghost" download>
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>تحميل السيرة (PDF)</span>
+            </a>
+          </div>
+
+          <dl class="hero-metrics" aria-label="أبرز المؤشرات المهنية">
+            <div class="metric-card">
+              <dt>بداية المسيرة</dt>
+              <dd>2003 م</dd>
+            </div>
+            <div class="metric-card">
+              <dt>التصنيف المهني</dt>
+              <dd>مدرب معتمد <span lang="en">TOT</span></dd>
+            </div>
+            <div class="metric-card">
+              <dt>المؤتمرات العلمية</dt>
+              <dd>13 مؤتمراً دولياً</dd>
+            </div>
+            <div class="metric-card">
+              <dt>التحديث</dt>
+              <dd>فبراير 2025</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-portrait-frame">
+          <div class="portrait-mat">
+            <picture>
+              <source srcset="portrait.webp" type="image/webp">
+              <img
+                src="portrait.jpg"
+                alt="الصورة الشخصية للأستاذ ياسر محمد خضري محمد"
+                class="portrait-img"
+                width="306"
+                height="504"
+                sizes="(max-width: 40rem) 232px, (max-width: 58rem) 280px, 344px"
+                fetchpriority="high"
+              >
+            </picture>
+          </div>
+          <figcaption class="portrait-caption">
+            <span>أ / ياسر محمد خضري</span>
+            <span>الأقصر — مصر</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- About & Personal Profile -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker">الملف الشخصي</p>
+          <h2>نبذة تعريفية والبيانات الشخصية</h2>
+        </header>
+
+        <div class="about-grid">
+          <article class="card reveal">
+            <h3>المؤهل والعضويات العلمية</h3>
+            <ul class="detail-list">
+              <li>
+                <strong>درجة الدراسات العليا:</strong> دبلومة إدارة الموارد البشرية — جامعة جنوب الوادي.
+              </li>
+              <li>
+                <strong>بكالوريوس علوم الحاسب الآلي:</strong> كلية العلوم بقنا — جامعة جنوب الوادي، دور يونيو 2003 م
+                بتقدير عام <strong>جيد</strong> (69.63%).
+              </li>
+              <li>
+                <strong>عضو لجنة تطوير التحول الرقمي</strong> بالمجلس الأعلى للجامعات المصرية.
+              </li>
+              <li>
+                <strong>عضو مكتب تسويق ونقل التكنولوجيا والابتكار (<span lang="en">TICO</span>)</strong> بأكاديمية البحث
+                العلمي والتكنولوجيا.
+              </li>
+              <li>
+                <strong>عضو نقابة المهن العلمية.</strong>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>البيانات الأساسية واللغات</h3>
+            <dl class="kv-list">
+              <div>
+                <dt>الاسم الكامل</dt>
+                <dd>ياسر محمد خضري محمد</dd>
+              </div>
+              <div>
+                <dt>تاريخ الميلاد</dt>
+                <dd>28 أبريل 1982</dd>
+              </div>
+              <div>
+                <dt>محل الإقامة</dt>
+                <dd>محافظة الأقصر — الطود</dd>
+              </div>
+              <div>
+                <dt>جهة العمل الحالية</dt>
+                <dd>جامعة الأقصر — مبنى الإدارة المركزية (العوامية)</dd>
+              </div>
+              <div>
+                <dt>الخدمة العسكرية</dt>
+                <dd>أنهى الخدمة العسكرية — قدوة حسنة</dd>
+              </div>
+              <div>
+                <dt>الحالة الاجتماعية</dt>
+                <dd>متزوج</dd>
+              </div>
+              <div>
+                <dt>اللغات</dt>
+                <dd>العربية (اللغة الأم)، الإنجليزية</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="card card-wide reveal">
+            <h3>القدرات القيادية والمعرفية</h3>
+            <ul class="pill-grid">
+              <li>التفكير الإبداعي وإنتاج أفكار ومفاهيم جديدة</li>
+              <li>تطبيق المعايير الدولية للجودة</li>
+              <li>قيادة وإدارة وتوجيه الفرق المهنية</li>
+              <li>العمل باستقلالية مع الحد الأدنى من الإشراف</li>
+              <li>إدارة وظائف التصميم والالتزام بالمواعيد النهائية</li>
+              <li>تجميع وتصنيف وتحليل البيانات</li>
+              <li>أساسيات التسويق الرقمي ومنصات التواصل الاجتماعي</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Roles -->
+    <section id="experience" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker">السجل الوظيفي</p>
+          <h2>المسيرة المهنية والأدوار المسندة</h2>
+          <p class="section-subtitle">
+            مسيرة متدرجة تجمع بين الإدارة التنفيذية للتحول الرقمي، تطوير البوابات الجامعية، الشبكات، والتدريب الأكاديمي
+            المعتمد.
+          </p>
+        </header>
+
+        <div class="experience-columns">
+          <div class="timeline-group reveal">
+            <h3 class="group-title">
+              <span class="badge-tag">حالياً</span>
+              جامعة الأقصر والمهام المسندة
+            </h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-period">حتى تاريخه</span>
+                <h4>مدير عام الإدارة العامة لنظم المعلومات والتحول الرقمي</h4>
+                <p class="timeline-org">جامعة الأقصر — مبنى الإدارة المركزية، العوامية</p>
+                <p>قيادة منظومة التحول الرقمي ونظم المعلومات الإدارية والتقنية على مستوى الجامعة.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-period">حتى تاريخه</span>
+                <h4>مدرب معتمد في أساسيات التحول الرقمي</h4>
+                <p class="timeline-org">المجلس الأعلى للجامعات المصرية ومركز التحول الرقمي بالجامعة</p>
+                <p>تقديم البرامج التدريبية المعتمدة لطلبة الدراسات العليا وأعضاء هيئة التدريس والعاملين.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-period">حتى تاريخه</span>
+                <h4>مدرب <span lang="en">ICDL</span> والتسويق الإلكتروني والإكسيل التجاري</h4>
+                <p class="timeline-org">مراكز التدريب والتأهيل الوظيفي والأكاديمية الدولية للتعليم والتدريب</p>
+                <p>إعداد وتدريب الكوادر في الرخصة الدولية لقيادة الحاسوب، التسويق الإلكتروني، والموارد البشرية وإدارة
+                  الأزمات.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-period">مستمر</span>
+                <h4>مصمم مواقع وجرافيك ومسوق إلكتروني ومحاضر تقني</h4>
+                <p class="timeline-org">مجال تكنولوجيا المعلومات وتطوير المحتوى الرقمي</p>
+                <p>تطوير المحتوى الإلكتروني باستخدام <span lang="en">WordPress</span> و<span lang="en">Moodle</span>
+                  و<span lang="en">Articulate</span> و<span lang="en">Adobe Captivate</span>.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="timeline-group reveal">
+            <h3 class="group-title">
+              <span class="badge-tag badge-muted">سابقاً</span>
+              جامعة جنوب الوادي والقوات المسلحة
+            </h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-period">حتى نوفمبر 2024</span>
+                <h4>مدير موقع جامعة جنوب الوادي الإلكتروني ومنسق التحول الرقمي</h4>
+                <p class="timeline-org">جامعة جنوب الوادي</p>
+                <p>إدارة فريق الموقع الإلكتروني للجامعة (حصل الموقع على المركز الأول في أنشطة مشروع نظم وتكنولوجيا
+                  المعلومات)، وعضو مشروع البوابات الرقمية بوزارة التعليم العالي.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-period">حتى نوفمبر 2024</span>
+                <h4>مسؤول نظم المعلومات الإدارية (<span lang="en">MIS</span>) والمعلوماتية الصحية (<span
+                    lang="en">HIS</span>)</h4>
+                <p class="timeline-org">جامعة جنوب الوادي والمستشفيات الجامعية</p>
+                <p>تصميم قواعد البيانات بنظم المعلومات الإدارية، وقيادة التحول الرقمي والمعلوماتية الصحية بالمستشفيات
+                  الجامعية.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-period">حتى نوفمبر 2024</span>
+                <h4>مختص الشبكات والصيانة المتقدمة</h4>
+                <p class="timeline-org">مركز المعلومات وشبكة الاتصالات — جامعة جنوب الوادي</p>
+                <p>إدارة البنية التحتية للشبكات، الصيانة المتقدمة، ومنسق تكنولوجيا المعلومات بالقوافل التكنولوجية ومشروع
+                  محو الأمية بمركز ومدينة الطود.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-period">2003 – 2004</span>
+                <h4>ملازم أول احتياط ورئيس فرع النظم / مدرب بمعهد النظم</h4>
+                <p class="timeline-org">القوات المسلحة المصرية</p>
+                <p>ملازم مجند ومدرب بمعهد النظم (2003)، ثم ملازم أول احتياط ورئيس فرع النظم بجهاز الخدمات العامة للقوات
+                  المسلحة (2004).</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Training Courses -->
+    <section id="credentials" class="section section-alt">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker">الاعتمادات المهنية</p>
+          <h2>الشهادات التخصصية والدورات التدريبية</h2>
+          <p class="section-subtitle">
+            شهادات دولية ومحلية موثقة من مايكروسوفت والمجلس الأعلى للجامعات وأكاديمية البحث العلمي واليونسكو/<span
+              lang="en">ICDL</span>.
+          </p>
+        </header>
+
+        <div class="featured-certs reveal">
+          <article class="cert-card">
+            <span class="cert-issuer">المجلس الأعلى للجامعات — <span lang="en">CUIT</span></span>
+            <h3>تدريب المدربين (<span lang="en">TOT Level 1</span>)</h3>
+            <p>شهادة اجتياز برنامج إعداد المدربين من الوحدة المركزية للتدريب على تكنولوجيا المعلومات — سبتمبر 2019.</p>
+          </article>
+          <article class="cert-card">
+            <span class="cert-issuer"><span lang="en">Microsoft</span> — ديسمبر 2021</span>
+            <h3>أخصائي مايكروسوفت أوفيس (<span lang="en">MOS</span>)</h3>
+            <p>شهادتان معتمدتان في <span lang="en">Office Excel® 2016</span> و<span lang="en">Office Word 2016</span>.
+            </p>
+          </article>
+          <article class="cert-card">
+            <span class="cert-issuer"><span lang="en">ICDL Arabia / ECDL</span></span>
+            <h3>الرخصة الدولية والتسويق الرقمي</h3>
+            <p>شهادة <span lang="en">ICDL 4.0</span> (2008) وشهادة المهارات التطبيقية في التسويق الرقمي <span
+                lang="en">Applied Digital Marketing</span> (2018).</p>
+          </article>
+          <article class="cert-card">
+            <span class="cert-issuer">أكاديمية البحث العلمي (<span lang="en">ASRT / TICO</span>)</span>
+            <h3>الابتكار وبراءات الاختراع</h3>
+            <p>شهادتا <span lang="en">TISC 101</span> (بحوث براءات الاختراع — 24 ساعة) و<span lang="en">TICO100</span>
+              (تسويق التكنولوجيا — 18 ساعة).</p>
+          </article>
+          <article class="cert-card">
+            <span class="cert-issuer">وزارة التعليم العالي — <span lang="en">HEEP</span></span>
+            <h3>مشروع نظم المعلومات الإدارية</h3>
+            <p>شهادة تقدير للجهود في مشروع نظم المعلومات الإدارية (<span lang="en">MIS</span>) بجامعة جنوب الوادي،
+              إضافةً لشهادة <span lang="en">SPSS</span> و<span lang="en">Photoshop</span>.</p>
+          </article>
+          <article class="cert-card">
+            <span class="cert-issuer">تكريمات وشهادات خبرة</span>
+            <h3>شهادات الخبرة والشكر والتقدير</h3>
+            <p>شهادات خبرة من القوات المسلحة وجامعة جنوب الوادي و<span lang="en">ICTC</span>، وتكريم المركز الأول لموقع
+              الجامعة وشكر مركز التطوير الوظيفي.</p>
+          </article>
+        </div>
+
+        <div class="filter-panel reveal">
+          <div class="filter-header">
+            <h3>تصفية سجل الدورات التدريبية (22 دورة)</h3>
+            <div class="filter-buttons" role="group" aria-label="تصفية الدورات حسب التخصص">
+              <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">الكل
+                (22)</button>
+              <button type="button" class="filter-btn" data-filter="leadership" aria-pressed="false">القيادة
+                والجودة</button>
+              <button type="button" class="filter-btn" data-filter="web-dev" aria-pressed="false">الويب
+                والبرمجة</button>
+              <button type="button" class="filter-btn" data-filter="data-systems" aria-pressed="false">البيانات
+                والنظم</button>
+              <button type="button" class="filter-btn" data-filter="design-marketing" aria-pressed="false">التصميم
+                والتسويق</button>
+            </div>
+          </div>
+
+          <p id="courses-status" class="filter-status" aria-live="polite">عرض جميع الدورات التدريبية (22 دورة)</p>
+
+          <ul id="courses-list" class="courses-grid">
+            <li data-category="leadership">البرنامج التأهيلي لإعداد القيادات الشبابية (المجلس القومي للشباب والجامعة
+              الأمريكية للعلوم)</li>
+            <li data-category="leadership">دورة إعداد المدربين (<span lang="en">TOT</span>) بالمجلس الأعلى للجامعات
+              المصرية</li>
+            <li data-category="leadership">إعداد المراجعين الخارجيين والمحاكاة — الهيئة القومية لضمان جودة التعليم
+              والاعتماد</li>
+            <li data-category="leadership">الدورة التدريبية بمشروع محو الأمية طبقاً لرؤية مصر 2030</li>
+            <li data-category="leadership">دورة التحكم في الذات (<span lang="en">Self Control</span>) والبرمجة اللغوية
+              العصبية (<span lang="en">NLP</span>)</li>
+            <li data-category="leadership">دورة الخرائط الذهنية (<span lang="en">Mind Maps</span>)</li>
+            <li data-category="leadership">مبادئ ومؤشرات أداء مكاتب نقل التكنولوجيا وأكاديمية البحث العلمي (<span
+                lang="en">TICO100</span>)</li>
+            <li data-category="leadership">دورة إجراء بحوث براءات الاختراع (<span lang="en">TISC 101</span>)</li>
+            <li data-category="web-dev">تطوير مواقع الجامعات ومراكز البحوث العالمية</li>
+            <li data-category="web-dev">دورة تقييم المواقع الإلكترونية — جامعة عين شمس</li>
+            <li data-category="web-dev">دورة تصميم المواقع (<span lang="en">Web Designing</span>)</li>
+            <li data-category="web-dev">دورة البرمجة بلغة <span lang="en">C#</span></li>
+            <li data-category="web-dev">دورة تطوير الويب باستخدام <span lang="en">ASP.net</span></li>
+            <li data-category="web-dev">دورة <span lang="en">Microsoft SharePoint 2010</span></li>
+            <li data-category="data-systems">دورة ذكاء الأعمال (<span lang="en">Business Intelligence - BI</span>) —
+              <span lang="en">IT Corp. Egypt</span></li>
+            <li data-category="data-systems">دورة التحليل الإحصائي باستخدام <span lang="en">SPSS</span></li>
+            <li data-category="data-systems">دورة نظم المعلومات الجغرافية <span lang="en">ArcGIS</span></li>
+            <li data-category="data-systems">دورة إدارة خوادم <span lang="en">Windows 2003 Server</span> وصيانة الحاسب
+              <span lang="en">A+ Technician</span></li>
+            <li data-category="data-systems">دورة الرخصة الدولية لقيادة الحاسوب (<span lang="en">ICDL</span>) و<span
+                lang="en">Advanced MS Office</span></li>
+            <li data-category="data-systems">دورة الإكسيل التجاري (<span lang="en">Commercial Excel</span>)</li>
+            <li data-category="design-marketing">دورة التسويق الإلكتروني (<span lang="en">SEO, Social Media, Research,
+                SEM</span>)</li>
+            <li data-category="design-marketing">دورة التصميم الجرافيكي <span lang="en">Adobe Photoshop</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker">الكفاءات التقنية</p>
+          <h2>مهارات الحاسب الآلي وتطوير الويب</h2>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-group reveal">
+            <h3>تطوير الويب والمحتوى الرقمي</h3>
+            <ul class="tag-list" lang="en">
+              <li>HTML / XHTML</li>
+              <li>CSS Technique (Expert)</li>
+              <li>JavaScript</li>
+              <li>W3C Standards</li>
+              <li>WordPress</li>
+              <li>Moodle LMS</li>
+              <li>Adobe Captivate</li>
+              <li>Articulate</li>
+              <li>SharePoint Designer</li>
+              <li>Dreamweaver &amp; Expression Web</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal">
+            <h3>لغات البرمجة وقواعد البيانات</h3>
+            <ul class="tag-list" lang="en">
+              <li>C / C++</li>
+              <li>C# &amp; ASP.net</li>
+              <li>VB.net</li>
+              <li>Visual Basic 6.0</li>
+              <li>Pascal &amp; FORTRAN</li>
+              <li>SQL Server</li>
+              <li>Microsoft Access DB</li>
+              <li>MIS &amp; HIS Systems</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal">
+            <h3>التصميم والأعمال والتحليل</h3>
+            <ul class="tag-list">
+              <li><span lang="en">Adobe Photoshop CS</span></li>
+              <li><span lang="en">Microsoft Office (2010–2016)</span></li>
+              <li><span lang="en">SPSS</span> للتحليل الإحصائي</li>
+              <li><span lang="en">Business Intelligence (BI)</span></li>
+              <li><span lang="en">ArcGIS</span></li>
+              <li>الإكسيل التجاري</li>
+              <li>التسويق الرقمي (<span lang="en">SEO / SEM</span>)</li>
+              <li>إدارة الشبكات والصيانة المتقدمة</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conferences & References -->
+    <section id="conferences" class="section section-alt">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker">الحضور الأكاديمي</p>
+          <h2>المؤتمرات العلمية والدولية والمراجع</h2>
+        </header>
+
+        <div class="accordions-wrap reveal">
+          <details name="academic-panels" class="accordion-card" open>
+            <summary>المؤتمرات العلمية والدولية المشاركة بها (2007 – 2019 | 13 مؤتمراً)</summary>
+            <div class="accordion-body">
+              <ol class="conference-list">
+                <li><strong>2019 (مارس):</strong> مؤتمر شباب الباحثين الخامس لقطاع العلوم الأساسية والهندسية</li>
+                <li><strong>2019 (فبراير):</strong> المؤتمر الدولي الخامس للنانوتكنولوجي لحياة أفضل</li>
+                <li><strong>2018 (نوفمبر):</strong> الملتقى الثقافي الأفريقي — جسر التواصل</li>
+                <li><strong>2018:</strong> المؤتمر الخامس للغة العربية وآدابها</li>
+                <li><strong>2018:</strong> المؤتمر الدولي الثاني للموارد الطبيعية والطاقة المتجددة</li>
+                <li><strong>2018:</strong> المؤتمر الدولي الرابع للنانوتكنولوجي لحياة أفضل</li>
+                <li><strong>2017:</strong> المؤتمر الدولي الأول للموارد الطبيعية والطاقة المتجددة</li>
+                <li><strong>2017:</strong> المؤتمر الدولي الثالث للنانوتكنولوجي وتطبيقاته</li>
+                <li><strong>2016:</strong> مؤتمر شباب الباحثين بالجامعات المصرية</li>
+                <li><strong>2016:</strong> المؤتمر الدولي الثاني للنانوتكنولوجي وتطبيقاته</li>
+                <li><strong>2015:</strong> المؤتمر الدولي الأول للنانوتكنولوجي وتطبيقاته</li>
+                <li><strong>2008 (12–14 أكتوبر):</strong> المؤتمر الدولي الرابع (قنا عبر العصور) — كلية الآداب، جامعة
+                  جنوب الوادي</li>
+                <li><strong>2007 (5–6 سبتمبر):</strong> مؤتمر مشاريع تطوير وتكنولوجيا التعليم العالي بالقاهرة</li>
+              </ol>
+            </div>
+          </details>
+
+          <details name="academic-panels" class="accordion-card">
+            <summary>شخصيات أكاديمية يمكن الرجوع إليها (المُزكّون)</summary>
+            <div class="accordion-body">
+              <div class="references-grid">
+                <article class="ref-card">
+                  <h4>أ.د. عباس محمد محمد منصور</h4>
+                  <p>رئيس جامعة جنوب الوادي السابق</p>
+                  <ul class="ref-links" lang="en">
+                    <li><a href="mailto:psvu@svu.edu.eg">psvu@svu.edu.eg</a></li>
+                    <li><a href="mailto:abbas_mansour@yahoo.com">abbas_mansour@yahoo.com</a></li>
+                  </ul>
+                </article>
+                <article class="ref-card">
+                  <h4>أ.د. محمد عمران خليفة</h4>
+                  <p>مدير مركز المعلومات بجامعة جنوب الوادي</p>
+                  <ul class="ref-links" lang="en">
+                    <li><a href="tel:+201069956799">002 01069956799</a></li>
+                    <li><a href="mailto:mokhalifa@svu.edu.eg">mokhalifa@svu.edu.eg</a></li>
+                    <li><a href="mailto:khalifaseis@gmail.com">khalifaseis@gmail.com</a></li>
+                  </ul>
+                </article>
+                <article class="ref-card">
+                  <h4>أ.د. محمد رمضان سعدي</h4>
+                  <p>كلية الحاسبات والمعلومات — جامعة الأقصر</p>
+                  <ul class="ref-links" lang="en">
+                    <li><a href="tel:+201004642669">01004642669</a></li>
+                    <li><a href="mailto:mrsaadi@svu.edu.eg">mrsaadi@svu.edu.eg</a></li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker">التواصل المباشر</p>
+          <h2>معلومات الاتصال ومقر العمل</h2>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <article class="contact-card">
+              <h3>الهاتف والواتساب</h3>
+              <ul class="contact-links" lang="en">
+                <li>
+                  <a href="tel:+201006515118" dir="ltr">+20 100 651 5118</a>
+                  <button type="button" class="copy-btn" data-copy="00201006515118"
+                    aria-label="نسخ رقم الهاتف 00201006515118">نسخ</button>
+                </li>
+                <li>
+                  <a href="tel:+201116762885" dir="ltr">+20 111 676 2885</a>
+                  <button type="button" class="copy-btn" data-copy="00201116762885"
+                    aria-label="نسخ رقم الهاتف 00201116762885">نسخ</button>
+                </li>
+                <li>
+                  <a href="https://wa.me/201006515118" target="_blank" rel="noopener noreferrer">مراسلة عبر واتساب</a>
+                </li>
+              </ul>
+            </article>
+
+            <article class="contact-card">
+              <h3>البريد الإلكتروني</h3>
+              <ul class="contact-links" lang="en">
+                <li>
+                  <a href="mailto:gmisdt@luxor.edu.eg">gmisdt@luxor.edu.eg</a>
+                  <button type="button" class="copy-btn" data-copy="gmisdt@luxor.edu.eg"
+                    aria-label="نسخ البريد الإلكتروني gmisdt@luxor.edu.eg">نسخ</button>
+                </li>
+                <li>
+                  <a href="mailto:yasserkhodary@svu.edu.eg">yasserkhodary@svu.edu.eg</a>
+                  <button type="button" class="copy-btn" data-copy="yasserkhodary@svu.edu.eg"
+                    aria-label="نسخ البريد الإلكتروني yasserkhodary@svu.edu.eg">نسخ</button>
+                </li>
+                <li>
+                  <a href="mailto:yasserkhodary@gmail.com">yasserkhodary@gmail.com</a>
+                  <button type="button" class="copy-btn" data-copy="yasserkhodary@gmail.com"
+                    aria-label="نسخ البريد الإلكتروني yasserkhodary@gmail.com">نسخ</button>
+                </li>
+              </ul>
+            </article>
+
+            <article class="contact-card">
+              <h3>عنوان العمل</h3>
+              <p>جامعة الأقصر — مبنى الإدارة المركزية — العوامية، محافظة الأقصر، جمهورية مصر العربية.</p>
+              <p class="muted-note">مقر الإقامة: محافظة الأقصر — الطود.</p>
+            </article>
+          </div>
+        </div>
+        <p id="copy-feedback" class="visually-hidden" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>ياسر محمد خضري محمد — مدير عام الإدارة العامة لنظم المعلومات والتحول الرقمي بجامعة الأقصر</p>
+      <p class="footer-meta">البيانات مستخلصة من السيرة الذاتية الرسمية (آخر تحديث: فبراير 2025)</p>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog for Quick Contact Card -->
+  <dialog id="quick-card-dialog" class="modal-dialog" closedby="any" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <h2 id="dialog-title">بطاقة التواصل السريع</h2>
+      <form method="dialog">
+        <button type="submit" class="icon-btn" aria-label="إغلاق النافذة">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <p class="dialog-name">أ / ياسر محمد خضري محمد</p>
+      <p class="dialog-role">مدير عام الإدارة العامة لنظم المعلومات والتحول الرقمي — جامعة الأقصر</p>
+      <dl class="dialog-list">
+        <div>
+          <dt>البريد الرسمي</dt>
+          <dd lang="en"><a href="mailto:gmisdt@luxor.edu.eg">gmisdt@luxor.edu.eg</a></dd>
+        </div>
+        <div>
+          <dt>البريد الأكاديمي</dt>
+          <dd lang="en"><a href="mailto:yasserkhodary@svu.edu.eg">yasserkhodary@svu.edu.eg</a></dd>
+        </div>
+        <div>
+          <dt>الهاتف / واتساب</dt>
+          <dd lang="en" dir="ltr"><a href="tel:+201006515118">00201006515118</a></dd>
+        </div>
+        <div>
+          <dt>هاتف إضافي</dt>
+          <dd lang="en" dir="ltr"><a href="tel:+201116762885">00201116762885</a></dd>
+        </div>
+        <div>
+          <dt>المقر</dt>
+          <dd>جامعة الأقصر — مبنى الإدارة المركزية — العوامية</dd>
+        </div>
+      </dl>
+    </div>
+    <form method="dialog" class="dialog-footer">
+      <button type="submit" class="btn btn-primary">إغلاق</button>
+    </form>
+  </dialog>
+
+  <script src="main.js" defer></script>
+</body>
+
+</html>
